@@ -11,8 +11,8 @@ javaScript의 기본형
 숫자 = num
 문자열 = strting
 불리언 = boolean (true & false)
-
 */
+
     var num= 5;  //p.13
     console.log(num);
     console.log("-----------");
