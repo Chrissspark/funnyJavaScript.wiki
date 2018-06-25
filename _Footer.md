@@ -1,1 +1,0 @@
-![logo](https://github.com/Chrissspark/funnyJavaScript/blob/master/img/logo.png)
