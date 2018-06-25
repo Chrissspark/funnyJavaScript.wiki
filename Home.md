@@ -1,1 +1,3 @@
-Welcome to the funnyJavaScript wiki!
+# 목록
+1. [함수]()
+2. []()
