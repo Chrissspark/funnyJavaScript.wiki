@@ -1,0 +1,29 @@
+mousemove는 마우스가 움직일 때마다 발생.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <script src="https://code.jquery.com/jquery-2.1.0.js"></script>
+  <title>Document</title>
+</head>
+<body>
+  <h1 id="hi">MOUSE MOVE</h1>      
+
+  <script>
+  $('html').mousemove(function(event){
+  $('#hi').offset({
+  left: event.pageX, 
+  top: event.pageY
+      });
+    
+  });
+
+  </script>
+
+</body>
+</html>
+```  
+**포지션의 시작은 좌상단에서 부터 시작이다.**
