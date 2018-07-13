@@ -1,1 +1,1 @@
-[go to moklok](https://github.com/Chrissspark/funnyJavaScript/wiki/0.%EB%AA%A9%EB%A1%9D)
+^^
